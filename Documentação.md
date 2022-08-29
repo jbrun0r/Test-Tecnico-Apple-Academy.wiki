@@ -46,13 +46,13 @@ Com o objetivo de saber se um determinado _id_ participou da mesma equipe que um
 #### Function:
 ```py
 ####### - Função para listar quais id(s) disponível(is) no ciclo para determinado id
-def busca_ciclo(matriz, id, l, c):#Parâmetros - recebe uma matriz(ciclo), 'id' (int)
-                                  #Parâmetros - 'l' = qtd linhas e 'c' = qtd colunas  
+def busca_ciclo(matriz, id, lx, cx):#Parâmetros - recebe uma matriz(ciclo), 'id' (int)
+                                  #Parâmetros - 'lx' = qtd linhas e 'cx' = qtd colunas  
   saida = []                 #lista saída da função contendo os id(s) disponível(is)
 
   # Laço duplo para percorrer todas as linhas e colunas da matriz
-  for l in range(0, l):                 #Percorre todas as linhas(var 'l') da matriz
-    for c in range(0, c):              #Percorre todas as colunas(var 'c') da matriz
+  for l in range(0, lx):                 #Percorre todas as linhas(var 'lx') da matriz
+    for c in range(0, cx):              #Percorre todas as colunas(var 'cx') da matriz
       # caso o conteúdo da matriz, não seja igual a 'id' parâmetro, ele irá fazer 
       # uma busca pela aquela linha, que representa a equipe.
       if(matriz[l][c]!=id):            #Verifica se o conteúdo é igual ao id passado
