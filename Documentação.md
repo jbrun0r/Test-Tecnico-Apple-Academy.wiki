@@ -1,6 +1,5 @@
 # Métodos
 >
-  <img align="center" alt="B-N" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original-wordmark.svg">
 
 ## Busca
 A Manipulação de listas é necessário, pois os alunos estão sendo identificados por _id_ e cada _ciclo_ é uma matriz de _id_. Com a objetivo de verificar se determinado _id_ está em uma determinada _lista_, nasce a função def busca, que fará uma buscas sequencial na _lista_.
