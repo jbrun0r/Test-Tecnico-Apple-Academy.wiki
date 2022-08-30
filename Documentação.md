@@ -189,12 +189,7 @@ def define_ciclo3():
   print()
   return convert(ciclo3_id, lista_str, ciclo3)                             #Irá retorna o ciclo 3
 ```
-###### Declaração:
-```py
-define_ciclo3(lista, id)
-```
-
 ##### Retorno
 ```py
-return 
+return ciclo3
 ```
